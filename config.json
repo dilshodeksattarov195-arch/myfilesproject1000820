@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "smsfalculate",
+        "uuid": 2728140,
+        "checksum": "i6ravr"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "production"
+    }
+}
